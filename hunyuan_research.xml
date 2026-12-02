@@ -7,7 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>RSS Creator</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 05:41:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:31:22 +0000</lastBuildDate>
+    <item>
+      <title>HyBioBench：面向真实生命科学研究的智能体评测基准</title>
+      <link>https://hy.tencent.com/research/hybiobench</link>
+      <guid isPermaLink="true">https://hy.tencent.com/research/hybiobench</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Hy4 flash：日常工作的极致性价比模型</title>
       <link>https://hy.tencent.com/research/hy4-flash</link>
