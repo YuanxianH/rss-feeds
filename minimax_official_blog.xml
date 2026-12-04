@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>RSS Creator</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:57:30 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 13:31:55 +0000</lastBuildDate>
+    <item>
+      <title>Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 - MiniMax Research</title>
+      <link>https://www.minimax.io/blog/forge-v2</link>
+      <description>We recently released MiniMax M4, setting a new state of the art among open-weight models across coding, long-horizon agentic tasks, and multimodal reasoning.</description>
+      <guid isPermaLink="true">https://www.minimax.io/blog/forge-v2</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>The H3 Family: Models, Community, and What's Next - MiniMax Research</title>
       <link>https://www.minimax.io/blog/minimax-h3-family</link>
