@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>RSS Creator</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 23:59:53 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:57:53 +0000</lastBuildDate>
+    <item>
+      <title>让开源模型成为数学家的好助手</title>
+      <link>https://hy.tencent.com/research/hymath</link>
+      <description>在数学前沿探索中，开源模型能帮数学家做什么？为了探明这个问题，我们整理了 140 个数学开放问题并评测了 7 个前沿模型。其中 Hy4 解决了 65 个问题，攻克了 Hammer 点源 X 射线问题中悬而未决数十年的关键遗留情形及其高维与弦函数推广。我们开源了所有解答，Hy4 的原始思维链轨迹，以及用于数学证明的多智能体系统 HyProver。我们希望开源模型也能成为数学家的好助手。</description>
+      <guid isPermaLink="true">https://hy.tencent.com/research/hymath</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>HyBioBench：面向真实生命科学研究的智能体评测基准</title>
       <link>https://hy.tencent.com/research/hybiobench</link>
