@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>RSS Creator</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 21:15:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:00:53 +0000</lastBuildDate>
     <item>
       <title>MiniMax-M1-80k-hf</title>
       <link>https://huggingface.co/MiniMaxAI/MiniMax-M1-80k-hf</link>
@@ -214,14 +214,14 @@
     <item>
       <title>MiniMax-H3</title>
       <link>https://huggingface.co/MiniMaxAI/MiniMax-H3</link>
-      <description>[HuggingFace Model] | image-text-to-video | Likes: 6875 | Tags: minimax-h3, diffusers, safetensors, text-to-video, image-to-video</description>
+      <description>[HuggingFace Model] | image-text-to-video | Likes: 6895 | Tags: minimax-h3, diffusers, safetensors, text-to-video, image-to-video</description>
       <guid isPermaLink="true">https://huggingface.co/MiniMaxAI/MiniMax-H3</guid>
       <pubDate>Tue, 28 Jul 2026 10:45:18 +0000</pubDate>
     </item>
     <item>
       <title>MiniMax-H3</title>
       <link>https://github.com/MiniMax-AI/MiniMax-H3</link>
-      <description>[GitHub Repo] | Language: Python | Stars: 12503</description>
+      <description>[GitHub Repo] | Language: Python | Stars: 12509</description>
       <guid isPermaLink="true">https://github.com/MiniMax-AI/MiniMax-H3</guid>
       <pubDate>Thu, 30 Jul 2026 08:41:09 +0000</pubDate>
     </item>
@@ -326,7 +326,7 @@
     <item>
       <title>MiniMax-H3-Image</title>
       <link>https://github.com/MiniMax-AI/MiniMax-H3-Image</link>
-      <description>[GitHub Repo] | MiniMax-H3-Image, an open-weight model for 16-megapixel image generation and editing. | Language: Python | Stars: 509 | Topics: agent-skills, diffusion-models, image-editing, image-generation, minimax-h3-image, text-to-image</description>
+      <description>[GitHub Repo] | MiniMax-H3-Image, an open-weight model for 16-megapixel image generation and editing. | Language: Python | Stars: 511 | Topics: agent-skills, diffusion-models, image-editing, image-generation, minimax-h3-image, text-to-image</description>
       <guid isPermaLink="true">https://github.com/MiniMax-AI/MiniMax-H3-Image</guid>
       <pubDate>Mon, 09 Nov 2026 17:11:00 +0000</pubDate>
     </item>
@@ -347,14 +347,14 @@
     <item>
       <title>Finance-Last-Exam</title>
       <link>https://github.com/MiniMax-AI/Finance-Last-Exam</link>
-      <description>[GitHub Repo] | Stars: 1</description>
+      <description>[GitHub Repo] | Stars: 2</description>
       <guid isPermaLink="true">https://github.com/MiniMax-AI/Finance-Last-Exam</guid>
       <pubDate>Tue, 01 Dec 2026 12:01:39 +0000</pubDate>
     </item>
     <item>
       <title>MiniMax-M4</title>
       <link>https://github.com/MiniMax-AI/MiniMax-M4</link>
-      <description>[GitHub Repo] | Stars: 1015</description>
+      <description>[GitHub Repo] | Stars: 1033</description>
       <guid isPermaLink="true">https://github.com/MiniMax-AI/MiniMax-M4</guid>
       <pubDate>Thu, 03 Dec 2026 07:05:26 +0000</pubDate>
     </item>
