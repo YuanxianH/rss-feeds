@@ -7,9 +7,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>RSS Creator</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 23:48:27 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:02:30 +0000</lastBuildDate>
     <item>
-      <title>从音频创作走向专业生产｜Seed Audio 1.5 正式发布</title>
+      <title>从音频创作走向专业生产｜
+Seed Audio 1.5 正式发布</title>
       <link>https://seed.bytedance.com/zh/blog/%E4%BB%8E%E9%9F%B3%E9%A2%91%E5%88%9B%E4%BD%9C%E8%B5%B0%E5%90%91%E4%B8%93%E4%B8%9A%E7%94%9F%E4%BA%A7-seed-audio-1-5-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83</link>
       <description>突破全模态参考、音频分轨能力，单次最长生成 6 分钟</description>
       <guid isPermaLink="false">1796008009002</guid>
@@ -36,7 +37,8 @@ Seedream 5.5 发布</title>
       <pubDate>Wed, 14 Oct 2026 00:00:00 +0800</pubDate>
     </item>
     <item>
-      <title>SeedRealtime 音视频全双工大模型发布：走向全模态自然交互</title>
+      <title>SeedRealtime 音视频全双工大模型发布
+走向全模态自然交互</title>
       <link>https://seed.bytedance.com/zh/blog/seedrealtime-%E9%9F%B3%E8%A7%86%E9%A2%91%E5%85%A8%E5%8F%8C%E5%B7%A5%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83-%E8%B5%B0%E5%90%91%E5%85%A8%E6%A8%A1%E6%80%81%E8%87%AA%E7%84%B6%E4%BA%A4%E4%BA%92</link>
       <description>作为原生音视频全双工大模型，联合理解声音、画面与时序信息，带来边看、边听、边说的自然交互体验</description>
       <guid isPermaLink="false">1785893583524</guid>
