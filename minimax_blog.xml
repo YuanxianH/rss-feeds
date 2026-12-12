@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>RSS Creator</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 14:02:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:25:41 +0000</lastBuildDate>
     <item>
       <title>MiniMax Speech 2.8: Breathing life into AI voice</title>
       <link>https://www.minimax.io/news/minimax-speech-28</link>
@@ -21,13 +21,6 @@
       <description>IO's keynote at MiniMax Partner Day 2026 — full text</description>
       <guid isPermaLink="true">https://www.minimax.io/news/dare-to-dream</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>MiniMax｜Japanese IP, Ready for the Global AI Era - MiniMax News</title>
-      <link>https://www.minimax.io/news/minimax-japanese-ip-ready-for-the-global-ai-era</link>
-      <description>On September 11, 2026, MiniMax and KAGAMIAI co-hosted the Japan IP.AI Co-Creation Conference in Shibuya, Tokyo. More than 150 companies from Japan and the United States joined us to explore the future</description>
-      <guid isPermaLink="true">https://www.minimax.io/news/minimax-japanese-ip-ready-for-the-global-ai-era</guid>
-      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
