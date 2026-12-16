@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>RSS Creator</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:27:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:53:49 +0000</lastBuildDate>
     <item>
       <title>细节更清晰，生成更可控｜Seed3D 3.0 正式发布</title>
       <link>https://seed.bytedance.com/zh/blog/%E7%BB%86%E8%8A%82%E6%9B%B4%E6%B8%85%E6%99%B0-%E7%94%9F%E6%88%90%E6%9B%B4%E5%8F%AF%E6%8E%A7-seed3d-3-0-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83</link>
@@ -94,7 +94,8 @@ Seedream 5.5 发布</title>
       <pubDate>Thu, 23 Apr 2026 00:00:00 +0800</pubDate>
     </item>
     <item>
-      <title>Seed 全双工语音大模型发布：懂倾听、抗干扰，走向更自然的交互</title>
+      <title>Seed 全双工语音大模型发布
+懂倾听、抗干扰，走向更自然的交互</title>
       <link>https://seed.bytedance.com/zh/blog/seed-%E5%85%A8%E5%8F%8C%E5%B7%A5%E8%AF%AD%E9%9F%B3%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83-%E6%87%82%E5%80%BE%E5%90%AC-%E6%8A%97%E5%B9%B2%E6%89%B0-%E8%B5%B0%E5%90%91%E6%9B%B4%E8%87%AA%E7%84%B6%E7%9A%84%E4%BA%A4%E4%BA%92</link>
       <description>作为原生全双工语音大模型，实现精准抗干扰与动态判停，交互更自然</description>
       <guid isPermaLink="false">1775551487993</guid>
@@ -149,7 +150,8 @@ Seedream 5.5 发布</title>
       <pubDate>Tue, 16 Dec 2025 18:47:38 +0800</pubDate>
     </item>
     <item>
-      <title>GR-RL 发布：突破 VLA 精细操作瓶颈，首次实现真机强化学习穿鞋带</title>
+      <title>GR-RL 发布：突破 VLA 精细操作瓶颈
+首次实现真机强化学习穿鞋带</title>
       <link>https://seed.bytedance.com/zh/blog/gr-rl-%E5%8F%91%E5%B8%83-%E7%AA%81%E7%A0%B4-vla-%E7%B2%BE%E7%BB%86%E6%93%8D%E4%BD%9C%E7%93%B6%E9%A2%88-%E9%A6%96%E6%AC%A1%E5%AE%9E%E7%8E%B0%E7%9C%9F%E6%9C%BA%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E7%A9%BF%E9%9E%8B%E5%B8%A6</link>
       <description>让 VLA 在真实环境中交互学习</description>
       <guid isPermaLink="false">1764650289938</guid>
@@ -184,7 +186,8 @@ Seedream 5.5 发布</title>
       <pubDate>Thu, 21 Aug 2025 00:00:00 +0800</pubDate>
     </item>
     <item>
-      <title>解锁任意模态模型训练，字节跳动 Seed 开源 VeOmni 框架</title>
+      <title>解锁任意模态模型训练
+字节跳动 Seed 开源 VeOmni 框架</title>
       <link>https://seed.bytedance.com/zh/blog/%E8%A7%A3%E9%94%81%E4%BB%BB%E6%84%8F%E6%A8%A1%E6%80%81%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83-%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8-seed-%E5%BC%80%E6%BA%90-veomni-%E6%A1%86%E6%9E%B6</link>
       <description>可将数周的工程开发时间缩短至几天</description>
       <guid isPermaLink="false">1788420302787</guid>
@@ -219,7 +222,8 @@ Seedream 5.5 发布</title>
       <pubDate>Wed, 23 Jul 2025 00:00:00 +0800</pubDate>
     </item>
     <item>
-      <title>Seed Research ￨通用机器人模型 GR-3 发布！支持高泛化、长程任务、柔性物体双臂操作</title>
+      <title>Seed Research ￨通用机器人模型 GR-3 发布！
+支持高泛化、长程任务、柔性物体双臂操作</title>
       <link>https://seed.bytedance.com/zh/blog/seed-research-%E9%80%9A%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%A8%A1%E5%9E%8B-gr-3-%E5%8F%91%E5%B8%83-%E6%94%AF%E6%8C%81%E9%AB%98%E6%B3%9B%E5%8C%96-%E9%95%BF%E7%A8%8B%E4%BB%BB%E5%8A%A1-%E6%9F%94%E6%80%A7%E7%89%A9%E4%BD%93%E5%8F%8C%E8%87%82%E6%93%8D%E4%BD%9C</link>
       <description>一个可泛化、支持长程以及复杂任务的机器人操作大模型</description>
       <guid isPermaLink="false">1788419707282</guid>

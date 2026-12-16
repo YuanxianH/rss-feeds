@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>RSS Creator</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:26:57 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:53:31 +0000</lastBuildDate>
+    <item>
+      <title>Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research</title>
+      <link>https://www.minimax.io/blog/m4-rl-mopd</link>
+      <description>In our previous post on Forge, we covered the systems side of M4’s post-training: rollout scheduling, co-located training and inference, and fault tolerance across tens of thousands of chips.</description>
+      <guid isPermaLink="true">https://www.minimax.io/blog/m4-rl-mopd</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>MiniMax Open-Sources MFlashKV: Chinese-Made SSDs Cut KV Cache Costs by About 99% - MiniMax Research</title>
       <link>https://www.minimax.io/blog/mflashkv-open</link>
