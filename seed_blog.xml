@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>RSS Creator</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 06:56:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:01:59 +0000</lastBuildDate>
     <item>
       <title>细节更清晰，生成更可控｜Seed3D 3.0 正式发布</title>
       <link>https://seed.bytedance.com/zh/blog/%E7%BB%86%E8%8A%82%E6%9B%B4%E6%B8%85%E6%99%B0-%E7%94%9F%E6%88%90%E6%9B%B4%E5%8F%AF%E6%8E%A7-seed3d-3-0-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83</link>
@@ -223,9 +223,9 @@ Seedance 1.5 pro 音视频创作模型正式发布</title>
       <pubDate>Wed, 23 Jul 2025 00:00:00 +0800</pubDate>
     </item>
     <item>
-      <title>Seed Research ￨通用机器人模型 GR-3 发布！
+      <title>通用机器人模型 GR-3 发布！
 支持高泛化、长程任务、柔性物体双臂操作</title>
-      <link>https://seed.bytedance.com/zh/blog/seed-research-%E9%80%9A%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%A8%A1%E5%9E%8B-gr-3-%E5%8F%91%E5%B8%83-%E6%94%AF%E6%8C%81%E9%AB%98%E6%B3%9B%E5%8C%96-%E9%95%BF%E7%A8%8B%E4%BB%BB%E5%8A%A1-%E6%9F%94%E6%80%A7%E7%89%A9%E4%BD%93%E5%8F%8C%E8%87%82%E6%93%8D%E4%BD%9C</link>
+      <link>https://seed.bytedance.com/zh/blog/%E9%80%9A%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%A8%A1%E5%9E%8B-gr-3-%E5%8F%91%E5%B8%83-%E6%94%AF%E6%8C%81%E9%AB%98%E6%B3%9B%E5%8C%96-%E9%95%BF%E7%A8%8B%E4%BB%BB%E5%8A%A1-%E6%9F%94%E6%80%A7%E7%89%A9%E4%BD%93%E5%8F%8C%E8%87%82%E6%93%8D%E4%BD%9C</link>
       <description>一个可泛化、支持长程以及复杂任务的机器人操作大模型</description>
       <guid isPermaLink="false">1788419707282</guid>
       <pubDate>Tue, 22 Jul 2025 00:00:00 +0800</pubDate>
