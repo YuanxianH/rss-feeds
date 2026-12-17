@@ -7,7 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>RSS Creator</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:51:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:56:24 +0000</lastBuildDate>
+    <item>
+      <title>Hy Image3.5 正式版发布</title>
+      <link>https://hy.tencent.com/research/hy-image35</link>
+      <guid isPermaLink="true">https://hy.tencent.com/research/hy-image35</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>让开源模型成为数学家的好助手</title>
       <link>https://hy.tencent.com/research/hymath</link>
