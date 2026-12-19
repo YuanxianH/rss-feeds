@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>RSS Creator</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:13:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:57:17 +0000</lastBuildDate>
+    <item>
+      <title>Curse of Corpus: Do Models Reason Beyond Counting and Composition?</title>
+      <link>https://ai.meta.com/research/publications/curse-of-corpus-do-models-reason-beyond-counting-and-composition/</link>
+      <description>Subrata Ashe, Thomas Rochman, Naren Nallapareddy, Adhi Ravichandran</description>
+      <guid isPermaLink="true">https://ai.meta.com/research/publications/curse-of-corpus-do-models-reason-beyond-counting-and-composition/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Unbundling Multimodal Vision Encoding</title>
       <link>https://ai.meta.com/research/publications/unbundling-multimodal-vision-encoding/</link>
@@ -35,13 +42,6 @@
       <description>Muse Glimmer team</description>
       <guid isPermaLink="true">https://ai.meta.com/research/publications/muse-glimmer-30b-an-on-device-agentic-model/</guid>
       <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Temporal Patterns of Arrhythmia and Conduction Disorder Diagnoses After Infective Endocarditis</title>
-      <link>https://ai.meta.com/research/publications/temporal-patterns-of-arrhythmia-and-conduction-disorder-diagnoses-after-infective-endocarditis/</link>
-      <description>Paddy Ssentongo</description>
-      <guid isPermaLink="true">https://ai.meta.com/research/publications/temporal-patterns-of-arrhythmia-and-conduction-disorder-diagnoses-after-infective-endocarditis/</guid>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Documented Dental Disease in Patients With Staphylococcus aureus Bacteremia</title>

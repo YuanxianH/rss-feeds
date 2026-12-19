@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>RSS Creator</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:13:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:57:46 +0000</lastBuildDate>
     <item>
       <title>MiniMax-M1-80k-hf</title>
       <link>https://huggingface.co/MiniMaxAI/MiniMax-M1-80k-hf</link>
@@ -53,7 +53,7 @@
     <item>
       <title>Mini-Agent</title>
       <link>https://github.com/MiniMax-AI/Mini-Agent</link>
-      <description>[GitHub Repo] | A minimal yet professional single agent demo project that showcases the core execution pipeline and production-grade features of agents. | Language: Python | Stars: 3091 | Topics: agent, llm, minimax</description>
+      <description>[GitHub Repo] | A minimal yet professional single agent demo project that showcases the core execution pipeline and production-grade features of agents. | Language: Python | Stars: 3092 | Topics: agent, llm, minimax</description>
       <guid isPermaLink="true">https://github.com/MiniMax-AI/Mini-Agent</guid>
       <pubDate>Fri, 31 Oct 2025 03:56:27 +0000</pubDate>
     </item>
@@ -186,7 +186,7 @@
     <item>
       <title>minimax-code</title>
       <link>https://github.com/MiniMax-AI/minimax-code</link>
-      <description>[GitHub Repo] | MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints | Language: TypeScript | Stars: 3895 | Topics: coding-agents, harness, minimax</description>
+      <description>[GitHub Repo] | MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints | Language: TypeScript | Stars: 3905 | Topics: coding-agents, harness, minimax</description>
       <guid isPermaLink="true">https://github.com/MiniMax-AI/minimax-code</guid>
       <pubDate>Mon, 01 Jun 2026 12:39:40 +0000</pubDate>
     </item>
@@ -207,21 +207,21 @@
     <item>
       <title>MSA</title>
       <link>https://github.com/MiniMax-AI/MSA</link>
-      <description>[GitHub Repo] | Language: Python | Stars: 520</description>
+      <description>[GitHub Repo] | Language: Python | Stars: 522</description>
       <guid isPermaLink="true">https://github.com/MiniMax-AI/MSA</guid>
       <pubDate>Thu, 11 Jun 2026 09:20:28 +0000</pubDate>
     </item>
     <item>
       <title>MiniMax-H3</title>
       <link>https://huggingface.co/MiniMaxAI/MiniMax-H3</link>
-      <description>[HuggingFace Model] | image-text-to-video | Likes: 7458 | Tags: minimax-h3, diffusers, safetensors, text-to-video, image-to-video</description>
+      <description>[HuggingFace Model] | image-text-to-video | Likes: 7465 | Tags: minimax-h3, diffusers, safetensors, text-to-video, image-to-video</description>
       <guid isPermaLink="true">https://huggingface.co/MiniMaxAI/MiniMax-H3</guid>
       <pubDate>Tue, 28 Jul 2026 10:45:18 +0000</pubDate>
     </item>
     <item>
       <title>MiniMax-H3</title>
       <link>https://github.com/MiniMax-AI/MiniMax-H3</link>
-      <description>[GitHub Repo] | Language: Python | Stars: 12835</description>
+      <description>[GitHub Repo] | Language: Python | Stars: 12812</description>
       <guid isPermaLink="true">https://github.com/MiniMax-AI/MiniMax-H3</guid>
       <pubDate>Thu, 30 Jul 2026 08:41:09 +0000</pubDate>
     </item>
@@ -305,7 +305,7 @@
     <item>
       <title>MiniMax-H3-Image</title>
       <link>https://huggingface.co/MiniMaxAI/MiniMax-H3-Image</link>
-      <description>[HuggingFace Model] | text-to-image | Likes: 1669 | Tags: minimax-h3, diffusers, safetensors, text-to-image, image-to-image</description>
+      <description>[HuggingFace Model] | text-to-image | Likes: 1670 | Tags: minimax-h3, diffusers, safetensors, text-to-image, image-to-image</description>
       <guid isPermaLink="true">https://huggingface.co/MiniMaxAI/MiniMax-H3-Image</guid>
       <pubDate>Tue, 03 Nov 2026 06:34:36 +0000</pubDate>
     </item>
@@ -340,21 +340,21 @@
     <item>
       <title>Finance-Last-Exam</title>
       <link>https://github.com/MiniMax-AI/Finance-Last-Exam</link>
-      <description>[GitHub Repo] | Language: HTML | Stars: 33</description>
+      <description>[GitHub Repo] | Language: HTML | Stars: 34</description>
       <guid isPermaLink="true">https://github.com/MiniMax-AI/Finance-Last-Exam</guid>
       <pubDate>Tue, 01 Dec 2026 12:01:39 +0000</pubDate>
     </item>
     <item>
       <title>MiniMax-M4</title>
       <link>https://github.com/MiniMax-AI/MiniMax-M4</link>
-      <description>[GitHub Repo] | Stars: 1345</description>
+      <description>[GitHub Repo] | Stars: 1346</description>
       <guid isPermaLink="true">https://github.com/MiniMax-AI/MiniMax-M4</guid>
       <pubDate>Thu, 03 Dec 2026 07:05:26 +0000</pubDate>
     </item>
     <item>
       <title>MFlashKV</title>
       <link>https://github.com/MiniMax-AI/MFlashKV</link>
-      <description>[GitHub Repo] | Language: C++ | Stars: 3333</description>
+      <description>[GitHub Repo] | Language: C++ | Stars: 3337</description>
       <guid isPermaLink="true">https://github.com/MiniMax-AI/MFlashKV</guid>
       <pubDate>Sat, 05 Dec 2026 06:13:39 +0000</pubDate>
     </item>
