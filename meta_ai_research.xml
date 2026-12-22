@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>RSS Creator</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:04:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:05:11 +0000</lastBuildDate>
     <item>
       <title>Curse of Corpus: Do Models Reason Beyond Counting and Composition?</title>
       <link>https://ai.meta.com/research/publications/curse-of-corpus-do-models-reason-beyond-counting-and-composition/</link>
@@ -88,7 +88,7 @@
     <item>
       <title>Human-Guided Agentic AI for End-to-End EHR Research: Sequential Antibody-Drug Conjugate Pathways in Breast Cancer</title>
       <link>https://ai.meta.com/research/publications/human-guided-agentic-ai-for-end-to-end-ehr-research-sequential-antibody-drug-conjugate-pathways-in-breast-cancer/</link>
-      <description>Arturo Loaiza-Bonilla</description>
+      <description>Arturo Loazia-Bonilla</description>
       <guid isPermaLink="true">https://ai.meta.com/research/publications/human-guided-agentic-ai-for-end-to-end-ehr-research-sequential-antibody-drug-conjugate-pathways-in-breast-cancer/</guid>
       <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
     </item>
