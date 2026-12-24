@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>RSS Creator</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:52:48 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:26:51 +0000</lastBuildDate>
     <item>
       <title>MiniMax-M1-40k-hf</title>
       <link>https://huggingface.co/MiniMaxAI/MiniMax-M1-40k-hf</link>
@@ -179,7 +179,7 @@
     <item>
       <title>minimax-code</title>
       <link>https://github.com/MiniMax-AI/minimax-code</link>
-      <description>[GitHub Repo] | MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints | Language: TypeScript | Stars: 4021 | Topics: coding-agents, harness, minimax</description>
+      <description>[GitHub Repo] | MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints | Language: TypeScript | Stars: 4028 | Topics: coding-agents, harness, minimax</description>
       <guid isPermaLink="true">https://github.com/MiniMax-AI/minimax-code</guid>
       <pubDate>Mon, 01 Jun 2026 12:39:40 +0000</pubDate>
     </item>
@@ -207,21 +207,21 @@
     <item>
       <title>MiniMax-H3</title>
       <link>https://huggingface.co/MiniMaxAI/MiniMax-H3</link>
-      <description>[HuggingFace Model] | image-text-to-video | Likes: 7655 | Tags: minimax-h3, diffusers, safetensors, text-to-video, image-to-video</description>
+      <description>[HuggingFace Model] | image-text-to-video | Likes: 7663 | Tags: minimax-h3, diffusers, safetensors, text-to-video, image-to-video</description>
       <guid isPermaLink="true">https://huggingface.co/MiniMaxAI/MiniMax-H3</guid>
       <pubDate>Tue, 28 Jul 2026 10:45:18 +0000</pubDate>
     </item>
     <item>
       <title>MiniMax-H3</title>
       <link>https://github.com/MiniMax-AI/MiniMax-H3</link>
-      <description>[GitHub Repo] | Language: Python | Stars: 12939</description>
+      <description>[GitHub Repo] | Language: Python | Stars: 12944</description>
       <guid isPermaLink="true">https://github.com/MiniMax-AI/MiniMax-H3</guid>
       <pubDate>Thu, 30 Jul 2026 08:41:09 +0000</pubDate>
     </item>
     <item>
       <title>MiniMax-Music3</title>
       <link>https://huggingface.co/MiniMaxAI/MiniMax-Music3</link>
-      <description>[HuggingFace Model] | text-to-audio | Likes: 1571 | Tags: diffusers, safetensors, minimax_music3, music-generation, text-to-music</description>
+      <description>[HuggingFace Model] | text-to-audio | Likes: 1572 | Tags: diffusers, safetensors, minimax_music3, music-generation, text-to-music</description>
       <guid isPermaLink="true">https://huggingface.co/MiniMaxAI/MiniMax-Music3</guid>
       <pubDate>Fri, 07 Aug 2026 12:23:29 +0000</pubDate>
     </item>
@@ -284,7 +284,7 @@
     <item>
       <title>MiniMax-M3.1-Flash</title>
       <link>https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash</link>
-      <description>[HuggingFace Model] | image-text-to-text | Likes: 598 | Tags: transformers, safetensors, minimax_m3_vl, image-text-to-text, multimodal</description>
+      <description>[HuggingFace Model] | image-text-to-text | Likes: 599 | Tags: transformers, safetensors, minimax_m3_vl, image-text-to-text, multimodal</description>
       <guid isPermaLink="true">https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash</guid>
       <pubDate>Sat, 17 Oct 2026 06:37:50 +0000</pubDate>
     </item>
@@ -298,7 +298,7 @@
     <item>
       <title>MiniMax-H3-Image</title>
       <link>https://huggingface.co/MiniMaxAI/MiniMax-H3-Image</link>
-      <description>[HuggingFace Model] | text-to-image | Likes: 1686 | Tags: minimax-h3, diffusers, safetensors, text-to-image, image-to-image</description>
+      <description>[HuggingFace Model] | text-to-image | Likes: 1691 | Tags: minimax-h3, diffusers, safetensors, text-to-image, image-to-image</description>
       <guid isPermaLink="true">https://huggingface.co/MiniMaxAI/MiniMax-H3-Image</guid>
       <pubDate>Tue, 03 Nov 2026 06:34:36 +0000</pubDate>
     </item>
@@ -333,7 +333,7 @@
     <item>
       <title>Finance-Last-Exam</title>
       <link>https://github.com/MiniMax-AI/Finance-Last-Exam</link>
-      <description>[GitHub Repo] | Language: HTML | Stars: 43</description>
+      <description>[GitHub Repo] | Language: HTML | Stars: 44</description>
       <guid isPermaLink="true">https://github.com/MiniMax-AI/Finance-Last-Exam</guid>
       <pubDate>Tue, 01 Dec 2026 12:01:39 +0000</pubDate>
     </item>
@@ -347,14 +347,14 @@
     <item>
       <title>MFlashKV</title>
       <link>https://github.com/MiniMax-AI/MFlashKV</link>
-      <description>[GitHub Repo] | Language: C++ | Stars: 3436</description>
+      <description>[GitHub Repo] | Language: C++ | Stars: 3447</description>
       <guid isPermaLink="true">https://github.com/MiniMax-AI/MFlashKV</guid>
       <pubDate>Sat, 05 Dec 2026 06:13:39 +0000</pubDate>
     </item>
     <item>
       <title>Chip-First-Exam</title>
       <link>https://github.com/MiniMax-AI/Chip-First-Exam</link>
-      <description>[GitHub Repo] | Language: Python | Stars: 16 | Topics: ai-agents, analog-circuits, benchmark, chip-design, eda, sky130, spice</description>
+      <description>[GitHub Repo] | Language: Python | Stars: 18 | Topics: ai-agents, analog-circuits, benchmark, chip-design, eda, sky130, spice</description>
       <guid isPermaLink="true">https://github.com/MiniMax-AI/Chip-First-Exam</guid>
       <pubDate>Mon, 21 Dec 2026 11:27:33 +0000</pubDate>
     </item>
