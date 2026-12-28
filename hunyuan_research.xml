@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>RSS Creator</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 07:49:48 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 18:42:49 +0000</lastBuildDate>
+    <item>
+      <title>Hypa: 拓展物理世界智能体</title>
+      <link>https://hy.tencent.com/research/hypa</link>
+      <description>Hypa 通过极简工具接口与规模化仿真环境合成，探索从数字智能体向物理智能体的 Scaling 路径。</description>
+      <guid isPermaLink="true">https://hy.tencent.com/research/hypa</guid>
+      <pubDate>Sun, 27 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Hy Image3.5 正式版发布</title>
       <link>https://hy.tencent.com/research/hy-image35</link>
