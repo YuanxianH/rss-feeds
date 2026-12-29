@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>RSS Creator</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 10:32:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:35:50 +0000</lastBuildDate>
+    <item>
+      <title>SeedWorld 世界模型发布</title>
+      <link>https://seed.bytedance.com/zh/blog/seedworld-%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83</link>
+      <description>领先的世界模拟能力，可精准控制空间、运动与事件</description>
+      <guid isPermaLink="false">1798457024211</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
     <item>
       <title>细节更清晰，生成更可控｜Seed3D 3.0 正式发布</title>
       <link>https://seed.bytedance.com/zh/blog/%E7%BB%86%E8%8A%82%E6%9B%B4%E6%B8%85%E6%99%B0-%E7%94%9F%E6%88%90%E6%9B%B4%E5%8F%AF%E6%8E%A7-seed3d-3-0-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83</link>
@@ -355,13 +362,6 @@ Seedance 1.5 pro 音视频创作模型正式发布</title>
       <description>4 月 17 日 API 正式上线</description>
       <guid isPermaLink="false">1763522215224</guid>
       <pubDate>Mon, 14 Apr 2025 00:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>Seedream 2.0 技术报告发布！数据处理、预训练、RLHF全流程公开</title>
-      <link>https://seed.bytedance.com/zh/blog/seedream-2-0-%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A%E5%8F%91%E5%B8%83-%E6%95%B0%E6%8D%AE%E5%A4%84%E7%90%86-%E9%A2%84%E8%AE%AD%E7%BB%83-rlhf%E5%85%A8%E6%B5%81%E7%A8%8B%E5%85%AC%E5%BC%80</link>
-      <description>文字渲染与国风出色，综合能力领先</description>
-      <guid isPermaLink="false">1763522369096</guid>
-      <pubDate>Wed, 12 Mar 2025 00:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
