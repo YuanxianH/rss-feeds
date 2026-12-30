@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>RSS Creator</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:12:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:42:17 +0000</lastBuildDate>
+    <item>
+      <title>Qwen-Image-3.5: From Generation to the 100th Edit</title>
+      <link>https://qwen.ai/blog?id=qwen-image-3.5</link>
+      <description>Today, Alibaba ATH is introducing Qwen-Image-3.5, our new model for image generation and editing. A game of Chinese chess begins in a Shanghai alley and ends on a battlefield. An address grows one character at a time, a child tries on a succession of outfits, and a single chess piece takes us into another world. Watch how the story unfolds in our launch film. Qwen-Image-3.5 supports text-to-image</description>
+      <guid isPermaLink="true">https://qwen.ai/blog?id=qwen-image-3.5</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 +0800</pubDate>
+    </item>
     <item>
       <title>Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation</title>
       <link>https://qwen.ai/blog?id=qwen-svg</link>
