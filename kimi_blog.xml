@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>RSS Creator</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 07:42:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:03:47 +0000</lastBuildDate>
     <item>
       <title>Kimi K3.2 Flash Tech Blog: Cost-Efficient and Fast AI</title>
       <link>https://www.kimi.ai/blog/kimi-k3-2-flash</link>
@@ -84,6 +84,67 @@
       <description>Kimi K2 is our latest Mixture-of-Experts model with 32 billion activated parameters and 1 trillion total parameters. It achieves state-of-the-art performance in frontier knowledge, math, and coding among non-thinking models.</description>
       <guid isPermaLink="true">https://www.kimi.ai/blog/kimi-k2</guid>
       <pubDate>Fri, 11 Jul 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kimi-VL Technical Report</title>
+      <link>https://www.kimi.ai/blog/kimi-vl</link>
+      <description>We present Kimi-VL, an efficient open-source Mixture-of-Experts (MoE) vision-language model (VLM) that offers advanced multimodal reasoning, long-context understanding, and strong agent capabilities—all while activating only 2.8B parameters in its language decoder (Kimi-VL-A3B).</description>
+      <guid isPermaLink="true">https://www.kimi.ai/blog/kimi-vl</guid>
+      <pubDate>Sat, 21 Jun 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kimi K2-Instruct-0905</title>
+      <link>https://www.kimi.ai/blog/kimi-k2-instruct-0905</link>
+      <description>Kimi K2-Instruct-0905 is the latest, most capable version of Kimi K2. It is a state-of-the-art mixture-of-experts (MoE) language model, featuring 32 billion activated parameters and a total of 1 trillion parameters.</description>
+      <guid isPermaLink="true">https://www.kimi.ai/blog/kimi-k2-instruct-0905</guid>
+    </item>
+    <item>
+      <title>Kimi-Researcher: End-to-End RL Training for Emerging Agentic Capabilities</title>
+      <link>https://www.kimi.ai/blog/kimi-researcher</link>
+      <description>Meet Kimi-Researcher, an autonomous agent that excels at multi-turn search and reasoning. It performs an average of 23 reasoning steps and explores over 200 URLs per task.</description>
+      <guid isPermaLink="true">https://www.kimi.ai/blog/kimi-researcher</guid>
+    </item>
+    <item>
+      <title>Introducing Kimi-Dev: A Strong and Open-source Coding LLM for Issue Resolution</title>
+      <link>https://www.kimi.ai/blog/kimi-dev</link>
+      <description>We introduce Kimi-Dev-72B, our new open-source coding LLM for software engineering tasks. Kimi-Dev-72B achieves a new state-of-the-art on SWE-bench Verified among open-source models.</description>
+      <guid isPermaLink="true">https://www.kimi.ai/blog/kimi-dev</guid>
+    </item>
+    <item>
+      <title>Kimi-Audio</title>
+      <link>https://www.kimi.ai/blog/kimi-audio</link>
+      <description>We present Kimi-Audio, an open-source audio foundation model excelling in audio understanding, generation, and conversation. This repository contains the official implementation, models, and evaluation toolkit for Kimi-Audio.</description>
+      <guid isPermaLink="true">https://www.kimi.ai/blog/kimi-audio</guid>
+    </item>
+    <item>
+      <title>Kimina-Prover Preview: Towards Large Formal Reasoning Models with Reinforcement Learning</title>
+      <link>https://www.kimi.ai/blog/kimina-prover-preview</link>
+      <description>Introducing Kimina-Prover Preview, the first large formal reasoning model that can reason in a human-like way and prove mathematical theorems rigorously in the Lean 4 language.</description>
+      <guid isPermaLink="true">https://www.kimi.ai/blog/kimina-prover-preview</guid>
+    </item>
+    <item>
+      <title>Muon is Scalable for LLM Training</title>
+      <link>https://www.kimi.ai/blog/moonlight</link>
+      <description>Based on these improvements, we introduce Moonlight, a 3B/16B-parameter Mixture-of-Expert (MoE) model trained with 5.7T tokens using Muon. Our model improves the current Pareto frontier, achieving better performance with much fewer training FLOPs compared to prior models.</description>
+      <guid isPermaLink="true">https://www.kimi.ai/blog/moonlight</guid>
+    </item>
+    <item>
+      <title>MoBA: Mixture of Block Attention for Long-Context LLMs</title>
+      <link>https://www.kimi.ai/blog/moba</link>
+      <description>In this work, we propose a solution that adheres to the “less structure” principle, allowing the model to autonomously determine where to attend, rather than introducing predefined biases.</description>
+      <guid isPermaLink="true">https://www.kimi.ai/blog/moba</guid>
+    </item>
+    <item>
+      <title>Kimi k1.5: Scaling Reinforcement Learning with LLMs</title>
+      <link>https://www.kimi.ai/blog/kimi-k1-5</link>
+      <description>Introducing Kimi k1.5 — an o1-level multi-modal model. Sota short-CoT performance, outperforming GPT-4o and Claude Sonnet 3.5 on AIME, MATH-500, LiveCodeBench by a large margin (up to +550%).</description>
+      <guid isPermaLink="true">https://www.kimi.ai/blog/kimi-k1-5</guid>
+    </item>
+    <item>
+      <title>Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving</title>
+      <link>https://www.kimi.ai/blog/mooncake</link>
+      <description>Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI. Under real workloads, Mooncake’s innovative architecture enables Kimi to handle 75% more requests while adhering to SLOs.</description>
+      <guid isPermaLink="true">https://www.kimi.ai/blog/mooncake</guid>
     </item>
   </channel>
 </rss>
