@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>RSS Creator</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 07:55:26 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:26:55 +0000</lastBuildDate>
+    <item>
+      <title>Proof is the Way for AI Security</title>
+      <link>https://ai.meta.com/research/publications/proof-is-the-way-for-ai-security/</link>
+      <description>Maya Bechler-Speicher, Pascal Kesseli, Zheng Zhao, Sacha-Élie Ayoun, Darius Feher, Ákos Hajdu, Robert Rusch, Opale Sjöstedt, Martin Trojer, Azalea Raad, Mark Harman, David Pichardie, Peter O'Hearn</description>
+      <guid isPermaLink="true">https://ai.meta.com/research/publications/proof-is-the-way-for-ai-security/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Pushes in a Burst Share Their Clicks: Randomized Evidence from a Notification Filter</title>
       <link>https://ai.meta.com/research/publications/pushes-in-a-burst-share-their-clicks-randomized-evidence-from-a-notification-filter/</link>
@@ -49,13 +56,6 @@
       <description>Muse Glimmer team</description>
       <guid isPermaLink="true">https://ai.meta.com/research/publications/muse-glimmer-30b-an-on-device-agentic-model/</guid>
       <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Trends in Emergency Department Visits for Electric Scooter and Electric Bicycle Injuries in the United States, 2014–2023: A Retrospective Observational Study</title>
-      <link>https://ai.meta.com/research/publications/trends-in-emergency-department-visits-for-electric-scooter-and-electric-bicycle-injuries-in-the-united-states-2014-2023-a-retrospective-observational-study/</link>
-      <description>Kritika Singh</description>
-      <guid isPermaLink="true">https://ai.meta.com/research/publications/trends-in-emergency-department-visits-for-electric-scooter-and-electric-bicycle-injuries-in-the-united-states-2014-2023-a-retrospective-observational-study/</guid>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Cladophialophora bantiana: a US clinical case series assisted by artificial intelligence</title>
